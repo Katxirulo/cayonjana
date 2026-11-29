@@ -7133,5 +7133,119 @@
       }
     ],
     "marcador": null
+  },
+  "254688": {
+    "version": 2,
+    "jornada": 8,
+    "local": "Vimenor",
+    "visitante": "San Martín",
+    "arbitro": "MARTINEZ FONTECILLA, FRANCISCO",
+    "equipos": {
+      "Vimenor": {
+        "titulares": [
+          {
+            "dorsal": "13",
+            "nombre": "CELESTINO DUARTE, LUIS"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "GONZALEZ SETIEN, MARCO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "COLSA PILA, MARIO"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "TORAYA ORTIZ, ÁLVARO"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "DAMALIA SOBRAO, OLIVIER"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "GUEMES ONTAÑON, ÁLVARO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "4",
+            "nombre": "RUIZ-ZORRILLA FOLLANA, YAGO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "LÓPEZ BARCENA, ÁNGEL"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "SAIZ ÁLVAREZ, ÁLVARO"
+          }
+        ]
+      },
+      "San Martín": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "ZABALETA DE LA FUENTE, GONZALO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "GONZALEZ FERNANDEZ, ALEX"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "PORTILLA PUENTE, JAVIER"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "GARCIA DE LA RASILLA COBO, ALEJO"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "FRAILE GARCIA, MATIAS"
+          },
+          {
+            "dorsal": "28",
+            "nombre": "OPORTO DE CABO, MATEO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "7",
+            "nombre": "SALARICHS MAZÓN, PABLO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "MULAI-ZEIN AZMAN, CHEJUNA"
+          },
+          {
+            "dorsal": "16",
+            "nombre": "ARGUMOSA BADA, NICOLAS"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 12,
+        "jugador": "TORAYA ORTIZ, ÁLVARO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 19,
+        "jugador": "LÓPEZ BARCENA, ÁNGEL",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 21,
+        "jugador": "LÓPEZ BARCENA, ÁNGEL",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
