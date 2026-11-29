@@ -6983,5 +6983,155 @@
       }
     ],
     "marcador": null
+  },
+  "254685": {
+    "version": 2,
+    "jornada": 8,
+    "local": "At. Cueto",
+    "visitante": "Amistad Sniace",
+    "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
+    "equipos": {
+      "At. Cueto": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "RODRÍGUEZ DE LA FLOR SÁNCHEZ, LUCA"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "HELGUERA DIEGO, MARCO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "SEDANO SALAZAR, NICOLÁS"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "NÚÑEZ TORRE, MARTÍN"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "MARTÍN INGUANZO, PABLO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "NAVEDO GONZÁLEZ, BOSCO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "5",
+            "nombre": "LOPEZ HERRERA, NEIZAN"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "TRUJEDA CARRAL, MILAN"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "SIERRA GARCÍA, NICOLÁS"
+          }
+        ]
+      },
+      "Amistad Sniace": {
+        "titulares": [
+          {
+            "dorsal": "13",
+            "nombre": "OBESO GONZALEZ, OLIVER"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "HERRERO ALONSO, MATEO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "LOPEZ PEÑA, MARC"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "VELASCO TORRONTEGUI, MARIO"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "GONZÁLEZ CONDE, LOLA"
+          },
+          {
+            "dorsal": "15",
+            "nombre": "VENTISCA HERRERA, DAVINIA"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "5",
+            "nombre": "FERNANDEZ ORTEGA, JAVIER"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "PEDRAJO MORANTE, MARIO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "MARTINEZ FERNANDEZ, BELTRAN"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 3,
+        "jugador": "SEDANO SALAZAR, NICOLÁS",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 6,
+        "jugador": "NAVEDO GONZÁLEZ, BOSCO",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 8,
+        "jugador": "LOPEZ PEÑA, MARC",
+        "equipo": "Amistad Sniace",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 11,
+        "jugador": "NAVEDO GONZÁLEZ, BOSCO",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 21,
+        "jugador": "MARTÍN INGUANZO, PABLO",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 27,
+        "jugador": "NÚÑEZ TORRE, MARTÍN",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 29,
+        "jugador": "NÚÑEZ TORRE, MARTÍN",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 37,
+        "jugador": "MARTÍN INGUANZO, PABLO",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 39,
+        "jugador": "NÚÑEZ TORRE, MARTÍN",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
