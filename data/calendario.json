@@ -349,7 +349,7 @@
     "At. Cueto|Amistad Sniace": {
       "fecha": "2026-11-29",
       "campo": "Pab. Col.Numancia",
-      "estado": "final",
+      "estado": "",
       "hora": "10:00",
       "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
       "acta": "254685"
@@ -420,31 +420,38 @@
   "10": {
     "Arenas de Iguña|Marina Sport": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. de La Serna Iguña.",
+      "estado": ""
     },
     "Rayo Santa Cruz|Ayron": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. de Soto La Marina",
+      "estado": ""
     },
     "At. Cueto|Textil Escudo": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. de Cueto Uco Lastra",
+      "estado": ""
     },
     "Tropezón|Velarde": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. Maria Pardo / R. Viar",
+      "estado": ""
     },
     "Cayón|Amistad Sniace": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. de Sta Mª.Cayón",
+      "estado": ""
     },
     "Vimenor|San Felices": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. de Liencres",
+      "estado": ""
     },
     "San Martín|Polanco": {
       "fecha": "2026-12-20",
-      "aprox": true
+      "campo": "Pab. de Suances",
+      "estado": ""
     }
   },
   "11": {
