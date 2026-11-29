@@ -7247,5 +7247,228 @@
       }
     ],
     "marcador": null
+  },
+  "254682": {
+    "version": 2,
+    "jornada": 8,
+    "local": "Ayron",
+    "visitante": "Marina Sport",
+    "arbitro": "GARCIA MAGALHAES, JOSE MARIA",
+    "equipos": {
+      "Ayron": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "ESPESO ORTIZ, OLIVER"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "RUIZ GONZALEZ, MARC"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "GARCIA RODRIGUEZ, LUCAS"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "LAMADRID BENITO, BRUNO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "GANCEDO PÉREZ, ARES"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "BEREGUIAIN GARCIA, LUCAS"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "VILLA PIÑERO, LUIS"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "PEREZ COBO, MARCOS"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "ALBO RUIZ, MANUEL"
+          }
+        ]
+      },
+      "Marina Sport": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "MAZO GALLAT, NICOLAS"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "SAINZ SAINZ, BRUNO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "BARRIOS JIMENEZ, ALFREDO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "MARTIN GONZALEZ, LUCA"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "GUTIERREZ DEL PINO, DARIO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "ALDEA MARTINEZ, MARCO"
+          }
+        ],
+        "suplentes": []
+      }
+    },
+    "goles": [
+      {
+        "minuto": 15,
+        "jugador": "ALBO RUIZ, MANUEL",
+        "equipo": "Ayron",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 26,
+        "jugador": "SAINZ SAINZ, BRUNO",
+        "equipo": "Marina Sport",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
+  },
+  "254686": {
+    "version": 2,
+    "jornada": 8,
+    "local": "Tropezón",
+    "visitante": "San Felices",
+    "arbitro": "VILLATE CUADRADO, JOSE FRANCISCO",
+    "equipos": {
+      "Tropezón": {
+        "titulares": [
+          {
+            "dorsal": "13",
+            "nombre": "PEREZ PARRO, GABRIEL"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "ARZA TABORDA, RAMSES"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "GUTIERREZ GARCIA, DANIEL"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "GONZALEZ RODRIGUEZ, ROQUE"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "POSTOLACHE MARTINEZ, CRISTIAN IONEL"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "DEL OJO CUETO, PABLO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "7",
+            "nombre": "FERNANDEZ MOREL, MIGUEL DAVID"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "TARRERO MANZANEDO, IVAN"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "MASA LEMA, MARCOS"
+          }
+        ]
+      },
+      "San Felices": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "GUTIERREZ FERNANDEZ, MARTIN"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "CASCUDO CEBALLOS, MATIAS"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "OUATTARA PORTILLA, OMAR"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "MUÑOZ PORTILLA, ELOY"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "RUIZ CEBALLOS, NOEL"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "HENALES RUIZ, UBAY"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "8",
+            "nombre": "MONTES CRUZ, BRUNO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "GUTIERREZ FERNANDEZ, GAEL"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "PEREDO DIAZ, HUGO"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "OBREGÓN MENDIGUCHIA, MARCO"
+          },
+          {
+            "dorsal": "14",
+            "nombre": "MAGALDI PORRAS, KEVIN"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 1,
+        "jugador": "MUÑOZ PORTILLA, ELOY",
+        "equipo": "San Felices",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 17,
+        "jugador": "CASCUDO CEBALLOS, MATIAS",
+        "equipo": "San Felices",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 25,
+        "jugador": "MUÑOZ PORTILLA, ELOY",
+        "equipo": "San Felices",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 36,
+        "jugador": "PEREDO DIAZ, HUGO",
+        "equipo": "San Felices",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
