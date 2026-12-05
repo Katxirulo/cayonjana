@@ -409,9 +409,10 @@
       "estado": ""
     },
     "Polanco|Vimenor": {
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-12",
       "campo": "Pab. de Polanco",
-      "estado": ""
+      "estado": "",
+      "hora": "10:00"
     },
     "Marina Sport|San Martín": {
       "fecha": "2026-12-12",
