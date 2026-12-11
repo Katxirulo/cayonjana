@@ -449,14 +449,16 @@
       "estado": ""
     },
     "At. Cueto|Textil Escudo": {
-      "fecha": "2026-12-20",
+      "fecha": "2026-12-19",
       "campo": "Pab. de Cueto Uco Lastra",
-      "estado": ""
+      "estado": "",
+      "hora": "11:00"
     },
     "Tropezón|Velarde": {
       "fecha": "2026-12-20",
-      "campo": "Pab. Maria Pardo / R. Viar",
-      "estado": ""
+      "campo": "Pab. E.P.Pachín",
+      "estado": "",
+      "hora": "12:00"
     },
     "Cayón|Amistad Sniace": {
       "fecha": "2026-12-19",
