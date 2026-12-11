@@ -384,42 +384,57 @@
       "fecha": "2026-12-12",
       "hora": "10:00",
       "campo": "Pab. Luis Urrutia Muriedas",
-      "estado": ""
+      "estado": "",
+      "arbitro": "SANTIN DEL CASTILLO, RAÚL",
+      "acta": "254691"
     },
     "Ayron|Arenas de Iguña": {
       "fecha": "2026-12-13",
       "campo": "Pab. de Vargas",
       "estado": "",
-      "hora": "11:00"
+      "hora": "11:00",
+      "arbitro": "MORANTE PARADA, BELEN",
+      "acta": "255196"
     },
     "Textil Escudo|Rayo Santa Cruz": {
       "fecha": "2026-12-13",
       "campo": "Pab. Juan M. Pares / Cabezón",
       "estado": "",
-      "hora": "10:30"
+      "hora": "10:30",
+      "arbitro": "GONZALEZ FERNANDEZ, RAQUEL",
+      "acta": "254690"
     },
     "Amistad Sniace|Tropezón": {
       "fecha": "2026-12-12",
       "campo": "Pab. E.P.Pachín",
       "estado": "",
-      "hora": "16:00"
+      "hora": "16:00",
+      "arbitro": "GARMENDIA SANTOS, ANDREA",
+      "acta": "254692"
     },
     "San Felices|Cayón": {
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-12",
       "campo": "Pab. de San Felices Buelna",
-      "estado": ""
+      "estado": "",
+      "hora": "13:00",
+      "arbitro": "SAN JOSE DIEZ, JAVIER",
+      "acta": "254693"
     },
     "Polanco|Vimenor": {
       "fecha": "2026-12-12",
       "campo": "Pab. de Polanco",
       "estado": "",
-      "hora": "10:00"
+      "hora": "10:00",
+      "arbitro": "GONZALEZ RAMIREZ, ALFREDO",
+      "acta": "254694"
     },
     "Marina Sport|San Martín": {
       "fecha": "2026-12-12",
       "campo": "Pab. de Soto La Marina",
       "estado": "",
-      "hora": "10:00"
+      "hora": "10:00",
+      "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
+      "acta": "254695"
     }
   },
   "10": {
