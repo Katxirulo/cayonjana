@@ -384,7 +384,7 @@
       "fecha": "2026-12-12",
       "hora": "10:00",
       "campo": "Pab. Luis Urrutia Muriedas",
-      "estado": "",
+      "estado": "final",
       "arbitro": "SANTIN DEL CASTILLO, RAÚL",
       "acta": "254691"
     },
@@ -423,7 +423,7 @@
     "Polanco|Vimenor": {
       "fecha": "2026-12-12",
       "campo": "Pab. de Polanco",
-      "estado": "",
+      "estado": "final",
       "hora": "10:00",
       "arbitro": "GONZALEZ RAMIREZ, ALFREDO",
       "acta": "254694"
@@ -431,7 +431,7 @@
     "Marina Sport|San Martín": {
       "fecha": "2026-12-12",
       "campo": "Pab. de Soto La Marina",
-      "estado": "",
+      "estado": "final",
       "hora": "10:00",
       "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
       "acta": "254695"

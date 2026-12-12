@@ -7470,5 +7470,390 @@
       }
     ],
     "marcador": null
+  },
+  "254691": {
+    "version": 2,
+    "jornada": 9,
+    "local": "Velarde",
+    "visitante": "At. Cueto",
+    "arbitro": "SANTIN DEL CASTILLO, RAÚL",
+    "equipos": {
+      "Velarde": {
+        "titulares": [
+          {
+            "dorsal": "13",
+            "nombre": "TEJA GANDARILLAS, GONZALO"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "BEGEGA DIEZ, MATIAS"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "LOPEZ ALVAREZ, HUGO"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "VAZQUEZ FERNANDEZ, CARLOS"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "MARTINEZ VRANCEANU, MATEO"
+          },
+          {
+            "dorsal": "14",
+            "nombre": "CASTANEDO SAINZ, ALEJANDRO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "HUIDOBRO POZUETA, SANTIAGO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "GARAY GARCIA, ERIK"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "MONTÓN MORENO, DIEGO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "PITUSCAN, IVAN"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "MACIAS CADELO, DARIO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "HEDILLA GONZALEZ, LUCAS"
+          }
+        ]
+      },
+      "At. Cueto": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "RODRÍGUEZ DE LA FLOR SÁNCHEZ, LUCA"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "HELGUERA DIEGO, MARCO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "SEDANO SALAZAR, NICOLÁS"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "NAVEDO GONZÁLEZ, BOSCO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "TRUJEDA CARRAL, MILAN"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "SIERRA GARCÍA, NICOLÁS"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "5",
+            "nombre": "LOPEZ HERRERA, NEIZAN"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "NÚÑEZ TORRE, MARTÍN"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "MARTÍN INGUANZO, PABLO"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 3,
+        "jugador": "PITUSCAN, IVAN",
+        "equipo": "Velarde",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 12,
+        "jugador": "MARTINEZ VRANCEANU, MATEO",
+        "equipo": "Velarde",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
+  },
+  "254694": {
+    "version": 2,
+    "jornada": 9,
+    "local": "Polanco",
+    "visitante": "Vimenor",
+    "arbitro": "GONZALEZ RAMIREZ, ALFREDO",
+    "equipos": {
+      "Polanco": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "RUISÁNCHEZ GÓMEZ-HOYAL, MARIO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "RAMOS BUSTAMANTE, LUKA"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "GARCIA FUARROS, LUCAS"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "VARONA CASTAÑEDA, THIAGO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "BUENO CRESPO, HUGO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "VARELA NARVÁEZ, MARIO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "GONZALEZ FERNANDEZ, MARCOS"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "BRUGOS GARCÍA, MARIO"
+          },
+          {
+            "dorsal": "20",
+            "nombre": "GOMEZ FUARROS, ANDRES"
+          }
+        ]
+      },
+      "Vimenor": {
+        "titulares": [
+          {
+            "dorsal": "13",
+            "nombre": "CELESTINO DUARTE, LUIS"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "COLSA PILA, MARIO"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "RUIZ-ZORRILLA FOLLANA, YAGO"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "DAMALIA SOBRAO, OLIVIER"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "SAIZ ÁLVAREZ, ÁLVARO"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "GUEMES ONTAÑON, ÁLVARO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "GONZALEZ SETIEN, MARCO"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "TORAYA ORTIZ, ÁLVARO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "LÓPEZ BARCENA, ÁNGEL"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 4,
+        "jugador": "RUIZ-ZORRILLA FOLLANA, YAGO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 7,
+        "jugador": "DAMALIA SOBRAO, OLIVIER",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 13,
+        "jugador": "GONZALEZ SETIEN, MARCO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 14,
+        "jugador": "TORAYA ORTIZ, ÁLVARO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 18,
+        "jugador": "LÓPEZ BARCENA, ÁNGEL",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 19,
+        "jugador": "TORAYA ORTIZ, ÁLVARO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 37,
+        "jugador": "TORAYA ORTIZ, ÁLVARO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 39,
+        "jugador": "GUEMES ONTAÑON, ÁLVARO",
+        "equipo": "Vimenor",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
+  },
+  "254695": {
+    "version": 2,
+    "jornada": 9,
+    "local": "Marina Sport",
+    "visitante": "San Martín",
+    "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
+    "equipos": {
+      "Marina Sport": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "ALDEA MARTINEZ, MARCO"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "SAINZ SAINZ, BRUNO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "BARRIOS JIMENEZ, ALFREDO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "MARTIN GONZALEZ, LUCA"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "GUTIERREZ DEL PINO, DARIO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "MAZO GALLAT, NICOLAS"
+          }
+        ],
+        "suplentes": []
+      },
+      "San Martín": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "CABO DE LA CAL, GONZALO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "GONZALEZ FERNANDEZ, ALEX"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "SALARICHS MAZÓN, PABLO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "GARCIA DE LA RASILLA COBO, ALEJO"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "FRAILE GARCIA, MATIAS"
+          },
+          {
+            "dorsal": "28",
+            "nombre": "OPORTO DE CABO, MATEO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "4",
+            "nombre": "ZABALETA DE LA FUENTE, GONZALO"
+          },
+          {
+            "dorsal": "16",
+            "nombre": "ARGUMOSA BADA, NICOLAS"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 4,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 12,
+        "jugador": "SAINZ SAINZ, BRUNO",
+        "equipo": "Marina Sport",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 19,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 25,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 32,
+        "jugador": "OPORTO DE CABO, MATEO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 35,
+        "jugador": "ZABALETA DE LA FUENTE, GONZALO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 39,
+        "jugador": "OPORTO DE CABO, MATEO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
