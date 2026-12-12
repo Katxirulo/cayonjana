@@ -7855,5 +7855,127 @@
       }
     ],
     "marcador": null
+  },
+  "254693": {
+    "version": 2,
+    "jornada": 9,
+    "local": "San Felices",
+    "visitante": "Cayón",
+    "arbitro": "SAN JOSE DIEZ, JAVIER",
+    "equipos": {
+      "San Felices": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "GUTIERREZ FERNANDEZ, MARTIN"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "CASCUDO CEBALLOS, MATIAS"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "OUATTARA PORTILLA, OMAR"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "MUÑOZ PORTILLA, ELOY"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "RUIZ CEBALLOS, NOEL"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "HENALES RUIZ, UBAY"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "8",
+            "nombre": "MONTES CRUZ, BRUNO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "GUTIERREZ FERNANDEZ, GAEL"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "PEREDO DIAZ, HUGO"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "OBREGÓN MENDIGUCHIA, MARCO"
+          },
+          {
+            "dorsal": "14",
+            "nombre": "MAGALDI PORRAS, KEVIN"
+          }
+        ]
+      },
+      "Cayón": {
+        "titulares": [
+          {
+            "dorsal": "2",
+            "nombre": "RUIZ COBO, LUCIA"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "MARTINEZ PELAYO, CESAR"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "LOPEZ MANTECON, KYLIAN"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "GÓMEZ DE LA GALA, DAREM"
+          },
+          {
+            "dorsal": "24",
+            "nombre": "MANTECA BECERRIL, MARIO"
+          },
+          {
+            "dorsal": "27",
+            "nombre": "COLSA DE LA PINTA, GAEL"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "4",
+            "nombre": "MENDIGUCHIA MANTECA, DEVA"
+          },
+          {
+            "dorsal": "14",
+            "nombre": "GRISHEV JUNCO, PERLA"
+          },
+          {
+            "dorsal": "35",
+            "nombre": "SAINZ SAINZ, JANA"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 15,
+        "jugador": "GUTIERREZ FERNANDEZ, GAEL",
+        "equipo": "San Felices",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 21,
+        "jugador": "MUÑOZ PORTILLA, ELOY",
+        "equipo": "San Felices",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 25,
+        "jugador": "COLSA DE LA PINTA, GAEL",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
