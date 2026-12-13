@@ -8091,5 +8091,147 @@
       }
     ],
     "marcador": null
+  },
+  "254690": {
+    "version": 2,
+    "jornada": 9,
+    "local": "Textil Escudo",
+    "visitante": "Rayo Santa Cruz",
+    "arbitro": "GONZALEZ FERNANDEZ, RAQUEL",
+    "equipos": {
+      "Textil Escudo": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "MACHADO ALEGRIA, DARIO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "RODRIGUEZ FERNANDEZ, SERGIO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "GONZALEZ GUTIERREZ, JOSE MANUEL"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "GONZALEZ GONZALEZ, ALEJO"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "MANTILLA FERNANDEZ, ALONSO"
+          },
+          {
+            "dorsal": "14",
+            "nombre": "GUTIERREZ SANCHEZ, LUCAS"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "6",
+            "nombre": "GONZALEZ MIER, IAN"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "ALEGRE MARTINEZ, HELENA"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "GOMEZ GOMEZ, LUCAS"
+          }
+        ]
+      },
+      "Rayo Santa Cruz": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "GUILLEN PISLARU, ADRIAN LUIS"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "BASCONES ARIAS, MATEO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "RUEDA CEBALLOS, SERGIO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "MONJE MARTINEZ, PABLO"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "MERAYO FERNANDEZ, LUCA"
+          },
+          {
+            "dorsal": "18",
+            "nombre": "FERNANDEZ CRUZ, MATEO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "3",
+            "nombre": "SERRANO PEÑA, DAVID"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "BOUZGARROU CASTANEDO, YUREM"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "GUTIERREZ MARTINEZ, CRISTIAN"
+          },
+          {
+            "dorsal": "20",
+            "nombre": "BOUZGARROU CASTANEDO, HEDI"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 3,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 13,
+        "jugador": "RUEDA CEBALLOS, SERGIO",
+        "equipo": "Rayo Santa Cruz",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 22,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 30,
+        "jugador": "GONZALEZ GUTIERREZ, JOSE MANUEL",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 33,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 35,
+        "jugador": "MERAYO FERNANDEZ, LUCA",
+        "equipo": "Rayo Santa Cruz",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 38,
+        "jugador": "FERNANDEZ CRUZ, MATEO",
+        "equipo": "Rayo Santa Cruz",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
