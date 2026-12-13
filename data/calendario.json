@@ -483,31 +483,39 @@
   "11": {
     "Velarde|Cayón": {
       "fecha": "2027-01-09",
-      "hora": "10:00"
+      "hora": "10:00",
+      "campo": "Pab. Luis Urrutia Muriedas",
+      "estado": ""
     },
     "Arenas de Iguña|Rayo Santa Cruz": {
       "fecha": "2027-01-10",
-      "aprox": true
+      "campo": "Pab. de La Serna Iguña.",
+      "estado": ""
     },
     "Ayron|At. Cueto": {
       "fecha": "2027-01-10",
-      "aprox": true
+      "campo": "Pab. de Vargas",
+      "estado": ""
     },
     "Textil Escudo|Tropezón": {
       "fecha": "2027-01-10",
-      "aprox": true
+      "campo": "Pab. Juan M. Pares / Cabezón",
+      "estado": ""
     },
     "Amistad Sniace|Vimenor": {
       "fecha": "2027-01-10",
-      "aprox": true
+      "campo": "Pab. E.P.Pachín",
+      "estado": ""
     },
     "San Felices|San Martín": {
       "fecha": "2027-01-10",
-      "aprox": true
+      "campo": "Pab. de San Felices Buelna",
+      "estado": ""
     },
     "Marina Sport|Polanco": {
       "fecha": "2027-01-10",
-      "aprox": true
+      "campo": "Pab. de Soto La Marina",
+      "estado": ""
     }
   },
   "12": {
