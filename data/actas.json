@@ -8233,5 +8233,129 @@
       }
     ],
     "marcador": null
+  },
+  "255196": {
+    "version": 2,
+    "jornada": 9,
+    "local": "Ayron",
+    "visitante": "Arenas de Iguña",
+    "arbitro": "MORANTE PARADA, BELEN",
+    "equipos": {
+      "Ayron": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "ALBO RUIZ, MANUEL"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "RUIZ GONZALEZ, MARC"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "GARCIA RODRIGUEZ, LUCAS"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "LAMADRID BENITO, BRUNO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "GANCEDO PÉREZ, ARES"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "BEREGUIAIN GARCIA, LUCAS"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "VILLA PIÑERO, LUIS"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "PEREZ COBO, MARCOS"
+          }
+        ]
+      },
+      "Arenas de Iguña": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "HERRERO DIAZ, JORGE"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "GONZALEZ PORTILLA, DANIEL"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "RODRIGUEZ MARTINEZ, GONZALO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "CASTILLO GUILLEN, AITOR"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "CALDERON FERNANDEZ, OSCAR"
+          },
+          {
+            "dorsal": "13",
+            "nombre": "AGUADO PEREDO, MARCO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "5",
+            "nombre": "FERNANDEZ RUIZ, ALEX"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "MARTINEZ VACA, MATEO"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 12,
+        "jugador": "RODRIGUEZ MARTINEZ, GONZALO",
+        "equipo": "Arenas de Iguña",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 15,
+        "jugador": "BEREGUIAIN GARCIA, LUCAS",
+        "equipo": "Ayron",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 18,
+        "jugador": "AGUADO PEREDO, MARCO",
+        "equipo": "Arenas de Iguña",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 23,
+        "jugador": "FERNANDEZ RUIZ, ALEX",
+        "equipo": "Arenas de Iguña",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 26,
+        "jugador": "RODRIGUEZ MARTINEZ, GONZALO",
+        "equipo": "Arenas de Iguña",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 30,
+        "jugador": "AGUADO PEREDO, MARCO",
+        "equipo": "Arenas de Iguña",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
