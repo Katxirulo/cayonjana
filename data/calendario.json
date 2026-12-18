@@ -441,7 +441,7 @@
     "Arenas de Iguña|Marina Sport": {
       "fecha": "2026-12-19",
       "campo": "Pab. de La Serna Iguña.",
-      "estado": "",
+      "estado": "aplazado",
       "hora": "11:00",
       "arbitro": "SAN JOSE DIEZ, JAVIER",
       "acta": "255183"
@@ -449,7 +449,7 @@
     "Rayo Santa Cruz|Ayron": {
       "fecha": "2026-12-20",
       "campo": "Pab. de Bezana",
-      "estado": "",
+      "estado": "aplazado",
       "hora": "11:00",
       "arbitro": "ARRIETA GUTIERREZ, VICTOR",
       "acta": "254697"
@@ -457,7 +457,7 @@
     "At. Cueto|Textil Escudo": {
       "fecha": "2026-12-19",
       "campo": "Pab. de Cueto Uco Lastra",
-      "estado": "",
+      "estado": "aplazado",
       "hora": "11:00",
       "arbitro": "ARAQUE MARTINEZ, ANTHONY JOSÉ",
       "acta": "254698"
@@ -465,7 +465,7 @@
     "Tropezón|Velarde": {
       "fecha": "2026-12-20",
       "campo": "Pab. E.P.Pachín",
-      "estado": "",
+      "estado": "aplazado",
       "hora": "12:00",
       "arbitro": "GARMENDIA SANTOS, ANDREA",
       "acta": "254699"
@@ -473,7 +473,7 @@
     "Cayón|Amistad Sniace": {
       "fecha": "2026-12-19",
       "campo": "Pab. de Sta Mª.Cayón",
-      "estado": "",
+      "estado": "aplazado",
       "hora": "10:00",
       "arbitro": "GONZALEZ RAMIREZ, ALFREDO",
       "acta": "254700"
@@ -481,7 +481,7 @@
     "Vimenor|San Felices": {
       "fecha": "2026-12-20",
       "campo": "Pab. de Liencres",
-      "estado": "",
+      "estado": "aplazado",
       "hora": "11:00",
       "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
       "acta": "254701"
@@ -490,7 +490,7 @@
       "fecha": "2026-12-18",
       "campo": "Pab. de Hinojedo",
       "estado": "",
-      "hora": "18:00",
+      "hora": "18:22",
       "arbitro": "GARMENDIA SANTOS, ANDREA",
       "acta": "254702"
     }
