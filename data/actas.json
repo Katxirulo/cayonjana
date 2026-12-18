@@ -8357,5 +8357,161 @@
       }
     ],
     "marcador": null
+  },
+  "254702": {
+    "version": 2,
+    "jornada": 10,
+    "local": "San Martín",
+    "visitante": "Polanco",
+    "arbitro": "GARMENDIA SANTOS, ANDREA",
+    "equipos": {
+      "San Martín": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "ARGUMOSA BADA, NICOLAS"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "GONZALEZ FERNANDEZ, ALEX"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "PORTILLA PUENTE, JAVIER"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "SALARICHS MAZÓN, PABLO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "GARCIA DE LA RASILLA COBO, ALEJO"
+          },
+          {
+            "dorsal": "28",
+            "nombre": "OPORTO DE CABO, MATEO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "CABO DE LA CAL, GONZALO"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "ZABALETA DE LA FUENTE, GONZALO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "MULAI-ZEIN AZMAN, CHEJUNA"
+          }
+        ]
+      },
+      "Polanco": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "RUISÁNCHEZ GÓMEZ-HOYAL, MARIO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "RAMOS BUSTAMANTE, LUKA"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "GARCIA FUARROS, LUCAS"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "VARONA CASTAÑEDA, THIAGO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "BUENO CRESPO, HUGO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "VARELA NARVÁEZ, MARIO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "2",
+            "nombre": "GONZALEZ FERNANDEZ, MARCOS"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "BRUGOS GARCÍA, MARIO"
+          },
+          {
+            "dorsal": "20",
+            "nombre": "GOMEZ FUARROS, ANDRES"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 2,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 3,
+        "jugador": "OPORTO DE CABO, MATEO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 12,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 13,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 14,
+        "jugador": "GARCIA DE LA RASILLA COBO, ALEJO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 22,
+        "jugador": "SALARICHS MAZÓN, PABLO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 29,
+        "jugador": "ARGUMOSA BADA, NICOLAS",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 32,
+        "jugador": "OPORTO DE CABO, MATEO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 35,
+        "jugador": "VARELA NARVÁEZ, MARIO",
+        "equipo": "Polanco",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 36,
+        "jugador": "CABO DE LA CAL, GONZALO",
+        "equipo": "San Martín",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
