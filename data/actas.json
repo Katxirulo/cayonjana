@@ -8513,5 +8513,167 @@
       }
     ],
     "marcador": null
+  },
+  "257490": {
+    "version": 2,
+    "jornada": 10,
+    "local": "At. Cueto",
+    "visitante": "Textil Escudo",
+    "arbitro": "ARAQUE MARTINEZ, ANTHONY JOSÉ",
+    "equipos": {
+      "At. Cueto": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "RODRÍGUEZ DE LA FLOR SÁNCHEZ, LUCA"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "HELGUERA DIEGO, MARCO"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "MARTÍN INGUANZO, PABLO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "NAVEDO GONZÁLEZ, BOSCO"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "TRUJEDA CARRAL, MILAN"
+          },
+          {
+            "dorsal": "12",
+            "nombre": "SIERRA GARCÍA, NICOLÁS"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "3",
+            "nombre": "SEDANO SALAZAR, NICOLÁS"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "LOPEZ HERRERA, NEIZAN"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "NÚÑEZ TORRE, MARTÍN"
+          }
+        ]
+      },
+      "Textil Escudo": {
+        "titulares": [
+          {
+            "dorsal": "1",
+            "nombre": "MACHADO ALEGRIA, DARIO"
+          },
+          {
+            "dorsal": "6",
+            "nombre": "GONZALEZ MIER, IAN"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "GONZALEZ GUTIERREZ, JOSE MANUEL"
+          },
+          {
+            "dorsal": "9",
+            "nombre": "ALEGRE MARTINEZ, HELENA"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "MANTILLA FERNANDEZ, ALONSO"
+          },
+          {
+            "dorsal": "11",
+            "nombre": "GOMEZ GOMEZ, LUCAS"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "3",
+            "nombre": "RODRIGUEZ FERNANDEZ, SERGIO"
+          },
+          {
+            "dorsal": "8",
+            "nombre": "GONZALEZ GONZALEZ, ALEJO"
+          },
+          {
+            "dorsal": "14",
+            "nombre": "GUTIERREZ SANCHEZ, LUCAS"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 6,
+        "jugador": "GONZALEZ MIER, IAN",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 7,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 13,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 16,
+        "jugador": "GONZALEZ GONZALEZ, ALEJO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 19,
+        "jugador": "MARTÍN INGUANZO, PABLO",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 21,
+        "jugador": "GOMEZ GOMEZ, LUCAS",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 25,
+        "jugador": "ALEGRE MARTINEZ, HELENA",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 28,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 32,
+        "jugador": "MANTILLA FERNANDEZ, ALONSO",
+        "equipo": "Textil Escudo",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 34,
+        "jugador": "SEDANO SALAZAR, NICOLÁS",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 39,
+        "jugador": "NAVEDO GONZÁLEZ, BOSCO",
+        "equipo": "At. Cueto",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }

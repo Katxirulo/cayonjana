@@ -439,52 +439,52 @@
   },
   "10": {
     "Arenas de Iguña|Marina Sport": {
-      "fecha": "2026-12-19",
+      "fecha": "2027-01-04",
       "campo": "Pab. de La Serna Iguña.",
-      "estado": "aplazado",
-      "hora": "11:00",
-      "arbitro": "SAN JOSE DIEZ, JAVIER",
-      "acta": "255183"
+      "estado": "",
+      "hora": "17:00",
+      "arbitro": "FERNÁNDEZ FERNÁNDEZ, RUBÉN",
+      "acta": "257489"
     },
     "Rayo Santa Cruz|Ayron": {
-      "fecha": "2026-12-20",
-      "campo": "Pab. de Bezana",
-      "estado": "aplazado",
-      "hora": "11:00",
-      "arbitro": "ARRIETA GUTIERREZ, VICTOR",
-      "acta": "254697"
+      "fecha": "2027-01-03",
+      "campo": "Pab. Jose Escandón",
+      "estado": "",
+      "hora": "12:00",
+      "arbitro": "FLICH GONZÁLEZ, JORGE",
+      "acta": "257518"
     },
     "At. Cueto|Textil Escudo": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-26",
       "campo": "Pab. de Cueto Uco Lastra",
-      "estado": "aplazado",
-      "hora": "11:00",
+      "estado": "final",
+      "hora": "12:00",
       "arbitro": "ARAQUE MARTINEZ, ANTHONY JOSÉ",
-      "acta": "254698"
+      "acta": "257490"
     },
     "Tropezón|Velarde": {
-      "fecha": "2026-12-20",
+      "fecha": "2027-01-03",
       "campo": "Pab. E.P.Pachín",
-      "estado": "aplazado",
+      "estado": "",
       "hora": "12:00",
-      "arbitro": "GARMENDIA SANTOS, ANDREA",
-      "acta": "254699"
+      "arbitro": "MORANTE PARADA, BELEN",
+      "acta": "257530"
     },
     "Cayón|Amistad Sniace": {
-      "fecha": "2026-12-19",
+      "fecha": "2027-01-02",
       "campo": "Pab. de Sta Mª.Cayón",
-      "estado": "aplazado",
-      "hora": "10:00",
-      "arbitro": "GONZALEZ RAMIREZ, ALFREDO",
-      "acta": "254700"
+      "estado": "",
+      "hora": "10:30",
+      "arbitro": "ESCOBEDO CLAUDIOS, MARIA",
+      "acta": "257480"
     },
     "Vimenor|San Felices": {
-      "fecha": "2026-12-20",
+      "fecha": "2027-01-03",
       "campo": "Pab. de Liencres",
-      "estado": "aplazado",
+      "estado": "",
       "hora": "11:00",
-      "arbitro": "ECHEZARRETA GONZÁLEZ, CESAR EDUARDO",
-      "acta": "254701"
+      "arbitro": "VECI LOPEZ, HECTOR",
+      "acta": "257520"
     },
     "San Martín|Polanco": {
       "fecha": "2026-12-18",
