@@ -503,14 +503,16 @@
       "estado": ""
     },
     "Arenas de Iguña|Rayo Santa Cruz": {
-      "fecha": "2027-01-10",
+      "fecha": "2027-01-09",
       "campo": "Pab. de La Serna Iguña.",
-      "estado": ""
+      "estado": "",
+      "hora": "11:00"
     },
     "Ayron|At. Cueto": {
       "fecha": "2027-01-10",
       "campo": "Pab. de Vargas",
-      "estado": ""
+      "estado": "",
+      "hora": "12:00"
     },
     "Textil Escudo|Tropezón": {
       "fecha": "2027-01-10",
