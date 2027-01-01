@@ -520,7 +520,9 @@ def revisar_jornadas(filas, cal, actas):
     for j in objetivo:
         print(f"Jornada {j}...")
         guardado = cal.get(str(j), {})
-        completo = all(guardado.get(f"{f[1]}|{f[2]}", {}).get("acta") and empezado(j, f) for f in por_jornada[j])
+        # (un partido aplazado nunca está completo: hay que volver a mirar su nueva fecha)
+        completo = all(guardado.get(f"{f[1]}|{f[2]}", {}).get("acta") and empezado(j, f)
+                       and guardado.get(f"{f[1]}|{f[2]}", {}).get("estado") != "aplazado" for f in por_jornada[j])
         try:
             if completo:
                 raise Bloqueado("ya está todo guardado")
