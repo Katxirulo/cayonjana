@@ -8675,5 +8675,147 @@
       }
     ],
     "marcador": null
+  },
+  "257480": {
+    "version": 2,
+    "jornada": 10,
+    "local": "Cayón",
+    "visitante": "Amistad Sniace",
+    "arbitro": "ESCOBEDO CLAUDIOS, MARIA",
+    "equipos": {
+      "Cayón": {
+        "titulares": [
+          {
+            "dorsal": "14",
+            "nombre": "GRISHEV JUNCO, PERLA"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "RUIZ COBO, LUCIA"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "MENDIGUCHIA MANTECA, DEVA"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "MARTINEZ PELAYO, CESAR"
+          },
+          {
+            "dorsal": "24",
+            "nombre": "MANTECA BECERRIL, MARIO"
+          },
+          {
+            "dorsal": "35",
+            "nombre": "SAINZ SAINZ, JANA"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "8",
+            "nombre": "LOPEZ MANTECON, KYLIAN"
+          },
+          {
+            "dorsal": "10",
+            "nombre": "GÓMEZ DE LA GALA, DAREM"
+          },
+          {
+            "dorsal": "27",
+            "nombre": "COLSA DE LA PINTA, GAEL"
+          }
+        ]
+      },
+      "Amistad Sniace": {
+        "titulares": [
+          {
+            "dorsal": "13",
+            "nombre": "OBESO GONZALEZ, OLIVER"
+          },
+          {
+            "dorsal": "2",
+            "nombre": "HERRERO ALONSO, MATEO"
+          },
+          {
+            "dorsal": "3",
+            "nombre": "LOPEZ PEÑA, MARC"
+          },
+          {
+            "dorsal": "4",
+            "nombre": "VELASCO TORRONTEGUI, MARIO"
+          },
+          {
+            "dorsal": "5",
+            "nombre": "FERNANDEZ ORTEGA, JAVIER"
+          },
+          {
+            "dorsal": "7",
+            "nombre": "PEDRAJO MORANTE, MARIO"
+          }
+        ],
+        "suplentes": [
+          {
+            "dorsal": "15",
+            "nombre": "VENTISCA HERRERA, DAVINIA"
+          }
+        ]
+      }
+    },
+    "goles": [
+      {
+        "minuto": 2,
+        "jugador": "MANTECA BECERRIL, MARIO",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 8,
+        "jugador": "LOPEZ PEÑA, MARC",
+        "equipo": "Amistad Sniace",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 14,
+        "jugador": "RUIZ COBO, LUCIA",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 18,
+        "jugador": "GÓMEZ DE LA GALA, DAREM",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 19,
+        "jugador": "GÓMEZ DE LA GALA, DAREM",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 24,
+        "jugador": "COLSA DE LA PINTA, GAEL",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 25,
+        "jugador": "RUIZ COBO, LUCIA",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 25,
+        "jugador": "LOPEZ PEÑA, MARC",
+        "equipo": "Amistad Sniace",
+        "tipo": "normal"
+      },
+      {
+        "minuto": 28,
+        "jugador": "MARTINEZ PELAYO, CESAR",
+        "equipo": "Cayón",
+        "tipo": "normal"
+      }
+    ],
+    "marcador": null
   }
 }
