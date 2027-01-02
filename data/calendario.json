@@ -530,9 +530,10 @@
       "estado": ""
     },
     "Marina Sport|Polanco": {
-      "fecha": "2027-01-10",
+      "fecha": "2027-01-09",
       "campo": "Pab. de Soto La Marina",
-      "estado": ""
+      "estado": "",
+      "hora": "10:00"
     }
   },
   "12": {
